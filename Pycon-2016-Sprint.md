@@ -13,25 +13,24 @@ To this end, we are encouraging people to work in **groups of two** (or even thr
 
 ## Step 2
 Set up your development environment
-* Ask Amy or Kjell for a slack invite
+* Chat: Ask Amy or Kjell for a slack invite
 * Get Kivy (and optionally Kivent) installed
-* Pick your tools for developing the graphical or sound assets
+* Pick your tools for developing the graphical or sound assets. (see [[Resources for Game Development]]).
 * Install jupyter notebook for documenting the process
 
 ## Step 3
-* Come up with (or pick) a game idea *or* pick a tutorial to follow
-* Create your github repo and add its name to the wiki
-* Tell amy the name of your repo so we can pull it in at the end of each day 
+* Come up with (or pick) a game idea *or* pick a tutorial to follow: 
+* Create your github repo and add its name to the [[Pycon 2016 Project List]]
 
 ## Step 4
 Learn the Kivy basics: We suggest at least:
-* kv (kvlang) files, 
-* properties and events
-* Layouts
+* [kv (kvlang) files](https://kivy.org/docs/gettingstarted/rules.html), 
+* [Kivy Properties](https://kivy.org/docs/gettingstarted/properties.html) and [Events](https://kivy.org/docs/gettingstarted/events.html)
+* [Layouts](https://kivy.org/docs/gettingstarted/layouts.html)
 
 ## Step 5
 * Make your game! We suggest you and your partners take turns programming and documenting (or if you prefer, **storytelling**), switching between roles whenever you take a break
 * We suggest you take a break (and commit your code!) every 25 minutes.
 
 ## Step 6
-* Give us your feedback when you are done: http://bit.ly/llf-pycon2016-sprint
+* Please [give us your feedback](http://bit.ly/llf-pycon2016-sprint) when you are done. This is the easiest way that you can help us make these events better. 
