@@ -13,7 +13,7 @@ To this end, we are encouraging people to work in **groups of two** (or even thr
 
 ## Step 2
 Set up your development environment
-* Chat: Ask Amy or Kjell for a slack invite
+* Chat: Ask Amy or Kjell for a [Slack invite](https://llf-game-camp.slack.com)
 * Get Kivy (and optionally Kivent) installed
 * Pick your tools for developing the graphical or sound assets. (see [[Resources for Game Development]]).
 * Install jupyter notebook for documenting the process
