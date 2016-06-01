@@ -14,22 +14,21 @@ To this end, we are encouraging people to work in **groups of two** (or even thr
 ## Step 2
 Set up your development environment
 * Chat: Ask Amy or Kjell for a [Slack invite](https://llf-game-camp.slack.com)
-* Get Kivy (and optionally Kivent) installed
-* Check out the tutorials in our [[Getting Started]] guide.
+* Set up your development environment. See our [[Getting Started]] guide.
 * Create your github repo and add its name to the [[Pycon 2016 Project List]]
 
 ## Step 3
-* Come up with a game idea (or pick from the list), 
+* Come up with a game idea (or pick from the [[Pycon 2016 Project List]]), 
 *or*
-* pick a tutorial to follow. We suggest
- * pong
- * invaders
+* pick a tutorial to follow. 
 
 ## Step 4
-Learn the Kivy basics: We suggest at least:
+Learn the Kivy basics: We suggest reviewing:
 * [kv (kvlang) files](https://kivy.org/docs/gettingstarted/rules.html), 
 * [Kivy Properties](https://kivy.org/docs/gettingstarted/properties.html) and [Events](https://kivy.org/docs/gettingstarted/events.html)
 * [Layouts](https://kivy.org/docs/gettingstarted/layouts.html)
+
+If there's a demand, we may choose to run some impromptu training sessions.
 
 ## Step 5
 * Make your game! It's best if you and your partners take turns programming and documenting (or if you prefer, **storytelling**), switching between roles whenever you take a break
