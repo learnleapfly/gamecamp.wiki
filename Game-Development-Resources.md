@@ -1,4 +1,4 @@
 # Lists of Game Development Resources
-* [Open Videogame Resources](http://open.commonly.cc/) (Public Domain Sprites, Music, etc.)
+* http://open.commonly.cc/
 * https://github.com/ellisonleao/magictools
-* [The Big List of Game Design](http://www.pixelprospector.com/the-big-list-of-game-design/)
+* http://www.pixelprospector.com/the-big-list-of-game-design/
