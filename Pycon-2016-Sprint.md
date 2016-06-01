@@ -1,1 +1,37 @@
 From June 2-4, we will be kicking off Game Camp with our inaugural sprint event. We will be uploading resources and links here
+
+===Tasks and Goals===
+The main goals for this sprint are to **explore** and **record** the process of making games with Python and Kivy, so they can be turned into fun, effective, and informative tutorials for others!
+
+* **Explore**; i.e. developing your game: We'd like you to all try your hand at making a game!
+* **Record**; i.e. documenting the process: This is as import (and arguably *more* important) than the code itself when developing tutorials. We want you to record your designs, your decisions, the problems you are encountering, and the solutions you came up with. These are the elements that make tutorials great.
+
+To this end, we are encouraging people to work in **groups of two*, and that you take turns *developing* and *documenting*.
+
+## Step 1
+* Find a partner
+
+## Step 2
+Set up your development environment
+* Ask Amy or Kjell for a slack invite
+* Get Kivy (and optionally Kivent) installed
+* Pick your tools for developing the graphical or sound assets
+* Install jupyter notebook for documenting the process
+
+## Step 3
+* Come up with (or pick) a game idea *or* pick a tutorial to follow
+* Create your github repo and add its name to the wiki
+* Tell amy the name of your repo so we can pull it in at the end of each day 
+
+## Step 4
+Learn the Kivy basics: We suggest at least:
+* kv (kvlang) files, 
+* properties and events
+* Layouts
+
+## Step 5
+* Make your game! We suggest you and your partners take turns programming and documenting (or if you prefer, **storytelling**), switching between roles whenever you take a break
+* We suggest you take a break (and commit your code!) every 25 minutes.
+
+## Step 6
+* Give us your feedback when you are done: http://bit.ly/llf-pycon2016-sprint
