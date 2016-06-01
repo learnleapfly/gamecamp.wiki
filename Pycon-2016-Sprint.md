@@ -3,7 +3,7 @@ From June 2-4, we will be kicking off Game Camp with our inaugural sprint event.
 # Goals of the Sprint
 The main goals for this sprint are to **explore** and **record** the process of making games with Python and Kivy, so they can be turned into fun, effective, and informative tutorials for others!
 
-* **Explore**; i.e. developing your game: We'd like you to all try your hand at making a game!
+* **Explore**; i.e. developing your game: We'd like you to all try your hand at making a game! Make mistakes, be messy and learn by doing!
 * **Record**; i.e. documenting the process: This is as important (and arguably *more* important) than the code itself when developing tutorials. We want you to record your designs, your decisions, the problems you are encountering, and the solutions you came up with. These are the elements that make tutorials great.
 
 To this end, we are encouraging people to work in **groups of two** (or even three), and that you **take turns** developing and documenting.
