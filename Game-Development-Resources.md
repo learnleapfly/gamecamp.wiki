@@ -6,13 +6,13 @@ If you find a link you think is useful for people writing games, please link to 
 * http://www.pixelprospector.com/the-big-list-of-game-design/
 
 ## Maps and Sprites
-* Create the map with [http://mapeditor.org Tiled]
-* [http://pyxeledit.com/ PyxelEdit] (Costs $9)
+* Create the map with [Tiled](http://mapeditor.org)
+* [PyxelEdit](http://pyxeledit.com/) (costs $9) 
 
 ## Sound Effects
-* The original: [http://www.drpetter.se/project_sfxr.html sfxr]
-* for Mac: [http://thirdcog.eu/apps/cfxr cfxr]
-* Web version: [http://www.bfxr.net/ bxfr]
+* The original: [sfxr](http://www.drpetter.se/project_sfxr.html)
+* for Mac: [cfxr](http://thirdcog.eu/apps/cfxr)
+* Web version: [bfxr](http://www.bfxr.net/ bxfr)
 
 ## The Entity Component Model
 * http://www.richardlord.net/blog/what-is-an-entity-framework
