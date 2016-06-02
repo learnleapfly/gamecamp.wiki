@@ -16,6 +16,11 @@ Pick your environment. Unfortunately, if you want to support both IOS and Androi
 ```
   source activate kivy2
 ```
+or in **Windows** simply
+```
+activate kivy2
+```
+
 As you develop apps, you may find issues that need fixing in kivy itself. Thus, we are going to set up your system to use kivy as a **developer**. Don't panic. It's better this way. If you have trouble with the workflow below, checkout
 our [Setup Issues doc](../Setup-Issues).
 
