@@ -4,7 +4,7 @@
 
 * **git**: You should use a use recent version of git. We are currently using at least '''git 2.6.4'''. If you are using a mac, we have a couple of tips for you.
 
-==Installing a Kivy Development Environment==
+## Installing a Kivy Development Environment
 You can set up a basic python2 (or python3) environments for installing kivy as follows:
 
 ```
@@ -39,8 +39,8 @@ make test
 ```
 
 
-== Kivy Development Resources==
+## Kivy Development Resources
 * Kivy developers are **very** helpful on IRC. If you're writing kivy code, it's a good idea to stay logged-in to the kivy IRC channel: [#kivy](https://botbot.me/freenode/kivy/) on Freenode, both to ask questions, and to answer things once you've learned a little. Don't forget to register your nick with the Freenode nickserv 
 
-==Reporting Kivy Issues==
+## Reporting Kivy Issues
 It's always possible you might find a bug that isn't your own fault! If you think you've found one in kivy, check out the [Contributing](https://kivy.org/docs/contribute.html) page at kivy.org. 
