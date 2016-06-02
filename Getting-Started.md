@@ -1,5 +1,12 @@
 Welcome to Game Camp!
 Here is some basic information to get you started. (missing content will be added before the sprint begins)
+
+### First, Get on Slack
+* Visit https://pyconsprints.herokuapp.com to request an account
+* Check you email
+* Join #gamecamp on https://pyconsprints.slack.com. 
+
+
 ### Configuring your Machine
 * [[Configuring Python, Python Modules, and Virtual Environments]]
 * [[Using Git]]
