@@ -31,7 +31,11 @@ For this sprint, we are going to work in groups of 2 (or 3).
 Learn the Kivy basics: We suggest reviewing:
 * [kv (kvlang) files](https://kivy.org/docs/gettingstarted/rules.html), 
 * [Kivy Properties](https://kivy.org/docs/gettingstarted/properties.html) and [Events](https://kivy.org/docs/gettingstarted/events.html)
-* [Layouts](https://kivy.org/docs/gettingstarted/layouts.html)
+* [Layouts](https://kivy.org/docs/gettingstarted/layouts.html) and play around with layouts interactively: 
+```
+cd YOUR_KIVY_CHECKOUT/examples/demo/kivycatalog
+python main.py
+```
 
 If there's a demand, we may choose to run some impromptu training sessions.
 
