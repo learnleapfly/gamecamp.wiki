@@ -101,7 +101,8 @@ This file will contain a list of all the packages in your environment, and their
 
 ### Conda virtual environments
 
-Of course, anaconda has these too. 
+Of course, anaconda has these too. **Warning** In Windows you'll need just ```activate``` instead of ```source activate```. 
+
 ```
  conda create -n data3 python=3.5
  source activate data3 
