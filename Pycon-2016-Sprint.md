@@ -1,4 +1,4 @@
-From June 2-4, we will be kicking off Game Camp with our inaugural sprint event.
+From June 2-4, we will be kicking off Game Camp with our inaugural sprint event. We are in **Portland 252**.
 
 # Goals of the Sprint
 The main goals for this sprint are to **explore** and **record** the process of making games with Python and Kivy, so they can be turned into fun, effective, and informative tutorials for others!
