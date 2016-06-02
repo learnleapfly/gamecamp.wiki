@@ -10,12 +10,14 @@ To this end, we are encouraging people to work in **groups of two** (or even thr
 
 ## Step 1
 * Find a partner
+* If you need help, talk to Kjell or Amy!
 
 ## Step 2
 Set up your development environment
 * Chat: Ask Amy or Kjell for a [Slack invite](https://llf-game-camp.slack.com)
 * Set up your development environment. See our [[Getting Started]] guide.
 * Create your github repo and add its name to the [[Pycon 2016 Project List]]
+* Check out the [Game Camp Wiki Pages]()
 
 ## Step 3
 * Come up with a game idea (or pick from the [[Pycon 2016 Project List]]), 
