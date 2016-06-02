@@ -3,6 +3,7 @@ Here is some basic information to get you started. (missing content will be adde
 ### Configuring your Machine
 * [[Configuring Python, Python Modules, and Virtual Environments]]
 * [[Using Git]]
+* [[Git Recipes]]
 * [[Setting up a Kivy Development Environment]]
 
 ### Choosing Licenses
