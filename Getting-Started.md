@@ -9,9 +9,9 @@ Here is some basic information to get you started.
 
 ### Configuring your Machine
 * [[Configuring Python, Python Modules, and Virtual Environments]]
+* [[Setting up a Kivy Development Environment]]
 * [[Using Git]]
 * [[Git Recipes]]
-* [[Setting up a Kivy Development Environment]]
 
 ### Choosing Licenses
 If you participate in Game Camp, it is **very** important that you create an **explicit** (and compatible) LICENSE file for your work. This is both to ensure that you get due credit for your work, and to ensure that others can make use of this work to teach people to code.
