@@ -1,8 +1,8 @@
 ## Dependencies
 
-* **Anaconda**: We recommend you use `conda` to manage virtual environments, python versions, and dependencies. If you haven't yet installed it, 
+* **Anaconda**: We recommend you use `conda` to manage virtual environments, python versions, and dependencies. If you haven't yet installed it, get it from [Continuum](https://www.continuum.io/downloads).
 
-* **git**: You should use a use recent version of git. We are currently using at least '''git 2.6.4'''. If you are using a mac, we have a couple of tips for you.
+* **git**: You should use a use [recent version of git](https://git-scm.com/download). We are currently using at least '''git 2.6.4'''. If you are using a mac, git ships with XCode, but `gitk` does not. If you like the graphical view of your git tree (and who doesn't?), we recommend you download and install a newer version.
 
 ## Installing a Kivy Development Environment
 You can set up a basic python2 (or python3) environments for installing kivy as follows:
