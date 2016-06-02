@@ -7,7 +7,8 @@ If you find a link you think is useful for people writing games, please link to 
 
 ## Maps and Sprites
 * Create the map with [Tiled](http://mapeditor.org)
-* [PyxelEdit](http://pyxeledit.com/) (costs $9) 
+* [Piskelapp](http://www.piskelapp.com/)
+* [PyxelEdit](http://pyxeledit.com/) (costs $9)
 
 ## Sound Effects
 * The original: [sfxr](http://www.drpetter.se/project_sfxr.html)
