@@ -36,7 +36,8 @@ Learn the Kivy basics: We suggest reviewing:
 If there's a demand, we may choose to run some impromptu training sessions.
 
 ## Step 5
-* Make your game! It's best if you and your partners take turns programming and documenting (or if you prefer, **storytelling**), switching between roles whenever you take a break
+* Make your game! It's best if you and your partners take turns programming and documenting (or if you prefer, **storytelling**), switching between roles whenever you take a break. Bonus points to documenting the process in a jupyter notebook using magics and screenshots. 
+** Do this in your own fork of the project or github repo and then we'll figure out how we want to pull it in at the end of the day. See [[Git Recipes]] for more on how to us git/github. 
 * We suggest you take a break (and commit your code!) every 25 minutes.
 
 ## Step 6
