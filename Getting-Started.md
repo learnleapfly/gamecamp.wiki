@@ -3,7 +3,7 @@ Here is some basic information to get you started. (missing content will be adde
 
 ### First, Get on Slack
 * Visit https://pyconsprints.herokuapp.com to request an account
-* Check you email
+* Check your email
 * Join #gamecamp on https://pyconsprints.slack.com. 
 
 
