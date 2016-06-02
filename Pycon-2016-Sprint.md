@@ -8,16 +8,19 @@ The main goals for this sprint are to **explore** and **record** the process of 
 
 To this end, we are encouraging people to work in **groups of two** (or even three), and that you **take turns** developing and documenting.
 
-## Step 1
-* Find a partner
-* If you need help, talk to Kjell or Amy!
+## Step 0
+* Get on slack! Go to https://pyconsprints.herokuapp.com/ to get an account, and then  join the [#gamecamp](https://pyconsprints.slack.com/archives/gamecamp) channel on https://pyconsprints.slack.com.
 
-## Step 2
+## Step 1
 Set up your development environment
-* Chat: Go to https://pyconsprints.herokuapp.com/ to get access to the pycon sprint slack team, and join the #gamecamp channel. 
 * Set up your development environment. See our [[Getting Started]] guide.
 * Create your github repo and add its name to the [[Pycon 2016 Project List]]
 * Check out the [Game Camp Wiki Pages]()
+
+## Step 2
+For this sprint, we are going to work in groups of 2 (or 3).
+* Find a partner
+* If you need help, talk to Kjell or Amy!
 
 ## Step 3
 * Come up with a game idea (or pick from the [[Pycon 2016 Project List]]), 
