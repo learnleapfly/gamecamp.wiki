@@ -1,3 +1,5 @@
+This material was given as a mini-tutorial called *Setting Up your Development Environment* at the Pycon 2016 Sprints. It is also accessible through the URL http://bit.ly/sprint-setup
+
 ## Python Versions
 
 These days, you have a choice between python 2.7 and python 3.5. Whenever possible, you should choose python 3.5. If this isn't possible, however, don't worry. Follow the directions below and you can easily and quickly switch between them. Or even use both. 
