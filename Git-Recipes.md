@@ -5,7 +5,7 @@ This page is a collection of _How do I do that_ style recipes for using git with
 Say I have a personal Github fork of [https://github.com/kivy/kivy kivy] at https://github.com/llfkj/kivy. Some time has passed since I created the fork, and a number of changes have happened upstream. I want to synchronize my fork with the upstream (kivy) repo. How do I do this?
 
 you need to:
-* Create an upstream remote, pointed to the [https://github.com/kivy/kivy kivy] repo, and
+* Create an upstream remote, pointed to the master [kivy](https://github.com/kivy/kivy kivy) repo, and
 * fetch and merge from the upstream repo
 
 ### Create an upstream remote
@@ -87,7 +87,7 @@ Fast-forward
 6. If you have dealt with all the merge conflicts, push it back to your github repo:
 
 ```
-$ git push
+$ git push origin master
 ```
 
 ## Caching your GitHub password on MacOS
