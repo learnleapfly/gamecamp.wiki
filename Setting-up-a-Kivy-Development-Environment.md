@@ -19,7 +19,7 @@ Pick your environment. Unfortunately, if you want to support both IOS and Androi
 As you develop apps, you may find issues that need fixing in kivy itself. Thus, we are going to set up your system to use kivy as a **developer**. Don't panic. It's better this way.
 
 * To fork the kivy repo, follow the _Code Workflow_ directions here: https://kivy.org/docs/contribute.html#code-workflow.
-* Install the kivy dependencies. This will depend on your platform. Follow the [Installing a development version](https://kivy.org/docs/installation/installation.html#development-version) instructions at the kivy site.
+* Install the kivy dependencies. This will depend on your platform. Follow the instructions in the [Development Version](https://kivy.org/docs/installation/installation.html#development-version) instructions at the kivy site.
  Note you will be cloning from **your** kivy fork, not the one at `github.org/kivy/kivy`
 ** '''Note''': As a general rule, you should do <code>conda install</code> instead of <code>pip install</code> throughout the kivy instructions
 
