@@ -1,4 +1,4 @@
-This material was given as a mini-tutorial called *Setting Up your Development Environment* at the Pycon 2016 Sprints. It is also accessible through the URL http://bit.ly/sprint-setup
+This material was given as a mini-tutorial called *Setting Up your Development Environment* at the Pycon 2016 Sprints. It is also accessible through the URL http://bit.ly/sprint-setup. Please let us know (or just fix!) any errors or omissions. Thanks, and happy sprinting!
 
 ## Python Versions
 
