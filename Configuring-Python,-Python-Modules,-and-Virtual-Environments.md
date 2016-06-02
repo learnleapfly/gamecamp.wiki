@@ -3,6 +3,9 @@
 These days, you have a choice between python 2.7 and python 3.5. Whenever possible, you should choose python 3.5. If this isn't possible, however, don't worry. Follow the directions below and you can easily and quickly switch between them. Or even use both. 
 
 ## Modules
+
+See http://python-packaging-user-guide.readthedocs.io/en/develop/installing/
+
 A lot of python works like this:
 ```
  from coolproject import life_saving_code
