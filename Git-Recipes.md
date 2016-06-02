@@ -2,7 +2,7 @@ This page is a collection of _How do I do that_ style recipes for using git with
 
 ## Syncing your project fork with the latest upstream version
 
-Say I have a personal Github fork of [kivy](https://github.com/kivy/kivy) at https://github.com/llfkj/kivy. Some time has passed since I created the fork, and a number of changes have happened upstream. I want to synchronize my fork with the upstream (kivy) repo. How do I do this?
+Say I have a personal Github fork of [https://github.com/kivy/kivy] at https://github.com/llfkj/kivy. Some time has passed since I created the fork, and a number of changes have happened upstream. I want to synchronize my fork with the upstream (kivy) repo. How do I do this?
 
 you need to:
 * Create an upstream remote, pointed to the master [kivy](https://github.com/kivy/kivy kivy) repo, and
