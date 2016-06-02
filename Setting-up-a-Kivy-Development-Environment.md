@@ -18,9 +18,16 @@ Pick your environment. Unfortunately, if you want to support both IOS and Androi
 ```
 As you develop apps, you may find issues that need fixing in kivy itself. Thus, we are going to set up your system to use kivy as a **developer**. Don't panic. It's better this way.
 
-* Follow the _Code Workflow_ directions here: https://kivy.org/docs/contribute.html#code-workflow to fork the kivy repo.
-* Install the kivy dependencies (e.g. SDL and gstreamer) by followingthe instructions for installing the kivy [https://kivy.org/docs/installation/installation.html#development-version development version] to build your developer install. Note you will be cloning from **your** kivy fork, not the one at `github.org/kivy/kivy`
+* To fork the kivy repo, follow the _Code Workflow_ directions here: https://kivy.org/docs/contribute.html#code-workflow.
+* Install the kivy dependencies. This will depend on your platform. Follow the [Installing a development version](https://kivy.org/docs/installation/installation.html#development-version) instructions at the kivy site.
+ Note you will be cloning from **your** kivy fork, not the one at `github.org/kivy/kivy`
 ** '''Note''': As a general rule, you should do <code>conda install</code> instead of <code>pip install</code> throughout the kivy instructions
+
+Special Notes:
+* For Ubuntu: Some of the package names are wrong
+* For MacOS: There is a bug in gstreamer 1.7 (in playing mono sound files). We would recommend you install the [latests version (1.8.1)](https://gstreamer.freedesktop.org/) instead.
+* For Windows:
+
 * Set up your PYTHONPATH. From the **kivy build directory**
 ```
  echo -e "\nexport PYTHONPATH=`pwd`:\$PYTHONPATH" >>~/.bash_profile
