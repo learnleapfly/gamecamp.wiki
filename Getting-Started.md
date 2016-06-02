@@ -1,5 +1,5 @@
 Welcome to Game Camp!
-Here is some basic information to get you started:
+Here is some basic information to get you started. (missing content will be added before the sprint begins)
 ### Configuring your Machine
 * [[Configuring Python, Python Modules, and Virtual Environments]]
 * [[Using Git]]
