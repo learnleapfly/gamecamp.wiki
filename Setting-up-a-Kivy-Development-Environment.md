@@ -16,7 +16,8 @@ Pick your environment. Unfortunately, if you want to support both IOS and Androi
 ```
   source activate kivy2
 ```
-As you develop apps, you may find issues that need fixing in kivy itself. Thus, we are going to set up your system to use kivy as a **developer**. Don't panic. It's better this way.
+As you develop apps, you may find issues that need fixing in kivy itself. Thus, we are going to set up your system to use kivy as a **developer**. Don't panic. It's better this way. If you have trouble with the workflow below, checkout
+our [Setup Issues doc](../Setup-Issues).
 
 * To fork the kivy repo, follow the _Code Workflow_ directions here: https://kivy.org/docs/contribute.html#code-workflow.
 * Install the kivy dependencies. This will depend on your platform. Follow the instructions in the [Development Version](https://kivy.org/docs/installation/installation.html#development-version) instructions at the kivy site.
