@@ -27,7 +27,7 @@ our [Setup Issues doc](../Setup-Issues).
 Special Notes:
 * For Ubuntu: Some of the package names are wrong
 * For MacOS: There is a bug in gstreamer 1.7 (in playing mono sound files). We would recommend you install the [latests version (1.8.1)](https://gstreamer.freedesktop.org/) instead.
-* For Windows:
+* For Windows: You need to `pip install kivy` before you can install the development version of kivy (from github). Once you have followed the [Use Development Kivy](https://kivy.org/docs/installation/installation-windows.html#use-development-kivy) instructions, do the pip install then do the `python setup.py` installation.
 
 * Set up your PYTHONPATH. From the **kivy build directory**
 ```
