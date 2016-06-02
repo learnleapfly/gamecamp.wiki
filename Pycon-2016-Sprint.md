@@ -14,7 +14,7 @@ To this end, we are encouraging people to work in **groups of two** (or even thr
 
 ## Step 2
 Set up your development environment
-* Chat: Ask Amy or Kjell for a [Slack invite](https://llf-game-camp.slack.com)
+* Chat: Go to https://pyconsprints.herokuapp.com/ to get access to the pycon sprint slack team, and join the #gamecamp channel. 
 * Set up your development environment. See our [[Getting Started]] guide.
 * Create your github repo and add its name to the [[Pycon 2016 Project List]]
 * Check out the [Game Camp Wiki Pages]()
