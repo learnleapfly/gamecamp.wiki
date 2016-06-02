@@ -1,5 +1,5 @@
 Welcome to Game Camp!
-Here is some basic information to get you started. (missing content will be added before the sprint begins)
+Here is some basic information to get you started.
 
 ### First, Get on Slack
 * Visit https://pyconsprints.herokuapp.com to request an account
