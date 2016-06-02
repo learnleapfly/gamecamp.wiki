@@ -26,6 +26,11 @@ As you develop apps, you may find issues that need fixing in kivy itself. Thus, 
  echo -e "\nexport PYTHONPATH=`pwd`:\$PYTHONPATH" >>~/.bash_profile
 ```
 
+Now source it to update your pythonpath:
+```
+source ~/.bash_profile
+```
+
 You should see something like this:
 ```
  tail ~/.bash_profile
