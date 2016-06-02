@@ -113,4 +113,4 @@ We could have combined the installation and creation lines as such:
  conda create -n data3 python=3.5 jupyter matplotlib seaborn numpy
 ```
 
-What's more, you **can mix pip and conda in a conda virtualenv**.
+What's more, you **can mix pip and conda in a conda virtualenv**. So you really don't have to choose between pip and conda. You can (and likely should) do both.
