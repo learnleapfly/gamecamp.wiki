@@ -1,14 +1,20 @@
 This page is a collection of _How do I do that_ style recipes for using git with Game Camp. If you find yourself looking up how to do a particular task with git, please consider adding a recipe here!
 
-## Syncing your project fork with the latest upstream version
+## Forking a project
+Whenever you clone a github project, we recommend you fork it first. This makes it easier later, if you want to submit patches upstream.
 
-Say I have a personal Github fork of https://github.com/kivy/kivy at https://github.com/llfkj/kivy. Some time has passed since I created the fork, and a number of changes have happened upstream. I want to synchronize my fork with the upstream (kivy) repo. How do I do this?
+* Log in to your GitHub account
+* Browse to the repository you are interested in (e.g. https://github.com/kivy/kivy)
+* Create a fork of the repository by clicking the **fork** button in the top left
+* Clone your fork of the repository onto your computer. 
+```
+git clone https://github.com/username/cloned_repo.git
+```
+Note: the trailing `.git` is optional.
+ 
+* Add the original repo as a remote source. (See _Create an upstream remote_ below)
 
-you need to:
-* Create an upstream remote, pointed to the master [kivy](https://github.com/kivy/kivy kivy) repo, and
-* fetch and merge from the upstream repo
-
-### Create an upstream remote
+## Create an upstream remote
 Note: You only need to do this **once** for a given project:
 
 1. List the current configured remote repository for your fork.
@@ -34,6 +40,15 @@ origin    https://github.com/YOUR_USERNAME/YOUR_FORK.git (push)
 upstream  https://github.com/ORIGINAL_OWNER/ORIGINAL_REPOSITORY.git (fetch)
 upstream  https://github.com/ORIGINAL_OWNER/ORIGINAL_REPOSITORY.git (push)
 ```
+
+## Syncing your project fork with the latest upstream version
+
+Say I have a personal Github fork of https://github.com/kivy/kivy at https://github.com/llfkj/kivy. Some time has passed since I created the fork, and a number of changes have happened upstream. I want to synchronize my fork with the upstream (kivy) repo. How do I do this?
+
+you need to:
+* Create an upstream remote, pointed to the master [kivy](https://github.com/kivy/kivy kivy) repo, and
+* fetch and merge from the upstream repo
+
 
 ### Fetch and merge from the upstream repo
 
