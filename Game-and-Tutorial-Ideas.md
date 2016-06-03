@@ -11,14 +11,14 @@ Need an idea to get started with? Here are some ideas you might try
 * Sliding Puzzle
 * Candy Crush / Bejewelled
 
-## Improve an existing game:
-* Minesweeper
-* Pong
-* Galaxy Invaders
+## Improve an existing tutorial:
+* [Pong](https://kivy.org/docs/tutorials/pong.html)
+* [Galaxy Invaders](https://github.com/learnleapfly/galaxy_invaders)
 
-## Go through a tutorial
-* Pong (Kivy site)
+## Turn a game into a tutorial:
+* [Minesweeper](https://github.com/learnleapfly/minesweeper)
+
+## Go through a 3rd party tutorial
 * Chaps 1-4 of Robert Ulloa's book: [Kivy:Interactive Applications in Python](http://amzn.to/1TKqH54)
-* Galaxy Invaders
 * the Kivent Tutorials
-* Flappy Bird (Pycon 2015)
+* [Flappy Bird](https://www.youtube.com/watch?v=U14P8gtjQmU) (Pycon 2015 Tutorial)
