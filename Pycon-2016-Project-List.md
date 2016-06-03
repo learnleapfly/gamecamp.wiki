@@ -6,6 +6,6 @@ Once you have chosen a game or tutorial idea, please add it, and a link to your 
 * [Galaxy Invaders](https://github.com/learnleapfly/galaxy_invaders) (@learnleapfly): 
 * [Minesweeper](https://github.com/learnleapfly/minesweeper) (Steve Astels)
 * [Pong Tutorial](https://github.com/learnleapfly/pong_tutorial) (from Kivy website): (Carl and Sophia)
-* [Pong Tutorial with Notes](https://bitbucket.org/dorianpula/kivy-gamecamp-pong-tutorial)
+* [Pong Tutorial with Notes](https://bitbucket.org/dorianpula/kivy-gamecamp-pong-tutorial) (Dorian)
 * Go (Andrew, Kevin)
 * [Runny Bird](https://github.com/jrrickerson/scroller) (George, JR)
