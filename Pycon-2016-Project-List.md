@@ -9,4 +9,4 @@ Once you have chosen a game or tutorial idea, please add it, and a link to your 
 * [Pong Tutorial with Notes](https://bitbucket.org/dorianpula/kivy-gamecamp-pong-tutorial) (Dorian)
 * Go (Andrew, Kevin)
 * [Runny Bird](https://github.com/jrrickerson/scroller) (George, JR)
-* [Scamble Clone](https://github.com/c-muller/scramble-clone) (Christo, )
+* [Scamble Clone](https://github.com/c-muller/scramble-clone) (Christo, Eric)
