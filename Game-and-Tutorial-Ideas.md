@@ -20,5 +20,5 @@ Need an idea to get started with? Here are some ideas you might try
 
 ## Go through a 3rd party tutorial
 * Chaps 1-4 of Robert Ulloa's book: [Kivy:Interactive Applications in Python](http://amzn.to/1TKqH54)
-* the Kivent Tutorials
 * [Flappy Bird](https://www.youtube.com/watch?v=U14P8gtjQmU) (Pycon 2015 Tutorial)
+* The 5-part [Kivent Tutorial](https://github.com/kivy/KivEnt/wiki/An-Introduction-to-KivEnt)
