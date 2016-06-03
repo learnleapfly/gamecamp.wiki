@@ -1,8 +1,8 @@
 ## Dependencies
+* modules and virtual environments
+ * for Mac and Linux users: **Anaconda**: We recommend you use `conda` to manage virtual environments, python versions, and dependencies. If you haven't yet installed it, get it from [Continuum](https://www.continuum.io/downloads).
 
-* for Mac and Linux users: **Anaconda**: We recommend you use `conda` to manage virtual environments, python versions, and dependencies. If you haven't yet installed it, get it from [Continuum](https://www.continuum.io/downloads).
-
-* For Windows users, we recommend `pip` and `virtualenv` for managing python and virtual environments.
+ * For Windows users, we recommend `pip` and `virtualenv` for managing python and virtual environments.
 
 * **git**: You should use a use [recent version of git](https://git-scm.com/download). We are currently using at least '''git 2.6.4'''. If you are using a mac, git ships with XCode, but `gitk` does not. If you like the graphical view of your git tree (and who doesn't?), we recommend you download and install a newer version.
 
