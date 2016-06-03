@@ -10,3 +10,4 @@ Once you have chosen a game or tutorial idea, please add it, and a link to your 
 * Go (Andrew, Kevin)
 * [Runny Bird](https://github.com/jrrickerson/scroller) (George, JR)
 * [Scamble Clone](https://github.com/c-muller/scramble-clone) (Christo, Eric)
+* [Pong Tutorial Notes](https://github.com/julisi/PongTutorial) (Julie and Rob)
