@@ -3,6 +3,8 @@ Once you have chosen a game or tutorial idea, please add it, and a link to your 
 (If you are stuck for ideas, see our [[Game and Tutorial Ideas]] page)
 
 ### Projects and Github Links
+* [Galaxy Invaders](https://github.com/llfkj/galaxy_invaders) (@learnleapfly): 
 * Minesweeper (@learnleapfly)
-* Galaxy Invaders (@learnleapfly): https://github.com/llfkj/galaxy_invaders
-* Pong Tutorial (from Kivy website): https://github.com/sophiavanvalkenburg/gamecamp/tree/master/pong_tutorial
+* Pong Tutorial (from Kivy website): [Carl and Sophia](https://github.com/sophiavanvalkenburg/gamecamp/tree/master/pong_tutorial)
+* Go (Andrew, Kevin)
+* Runny Bird (George, JR)
