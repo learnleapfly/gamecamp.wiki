@@ -1,6 +1,8 @@
 ## Dependencies
 
-* **Anaconda**: We recommend you use `conda` to manage virtual environments, python versions, and dependencies. If you haven't yet installed it, get it from [Continuum](https://www.continuum.io/downloads).
+* for Mac and Linux users: **Anaconda**: We recommend you use `conda` to manage virtual environments, python versions, and dependencies. If you haven't yet installed it, get it from [Continuum](https://www.continuum.io/downloads).
+
+* For Windows users, we recommend `pip` and `virtualenv` for managing python and virtual environments.
 
 * **git**: You should use a use [recent version of git](https://git-scm.com/download). We are currently using at least '''git 2.6.4'''. If you are using a mac, git ships with XCode, but `gitk` does not. If you like the graphical view of your git tree (and who doesn't?), we recommend you download and install a newer version.
 
@@ -21,8 +23,7 @@ or in **Windows** simply
 activate kivy2
 ```
 
-As you develop apps, you may find issues that need fixing in kivy itself. Thus, we are going to set up your system to use kivy as a **developer**. Don't panic. It's better this way. If you have trouble with the workflow below, checkout
-our [Setup Issues doc](../Setup-Issues).
+As you develop apps, you may find issues that need fixing in kivy itself. Thus, if possible, we are going to set up your system to use kivy as a **developer**. Don't panic. It's better this way. If you have trouble with the workflow below, check out our [Setup Issues doc](../Setup-Issues).
 
 * To fork the kivy repo, follow the _Code Workflow_ directions here: https://kivy.org/docs/contribute.html#code-workflow.
 * Install the kivy dependencies. This will depend on your platform. Follow the instructions in the [Development Version](https://kivy.org/docs/installation/installation.html#development-version) instructions at the kivy site.
