@@ -7,4 +7,4 @@ Once you have chosen a game or tutorial idea, please add it, and a link to your 
 * [Minesweeper](https://github.com/learnleapfly/minesweeper) (Steve Astels)
 * [Pong Tutorial](https://github.com/learnleapfly/pong_tutorial) (from Kivy website): (Carl and Sophia)
 * Go (Andrew, Kevin)
-* Runny Bird (George, JR)
+* [Runny Bird](https://github.com/jrrickerson/scroller) (George, JR)
