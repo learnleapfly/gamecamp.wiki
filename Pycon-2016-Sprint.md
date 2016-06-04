@@ -23,9 +23,11 @@ For this sprint, we are going to work in groups of 2 (or 3).
 * If you need help, talk to Kjell or Amy!
 
 ## Step 3
-* Come up with a game idea (or pick from the [[Pycon 2016 Project List]]), 
+* Come up with a game idea (or pick from the [[Pycon 2016 Project List]]),   
 *or*
 * pick a tutorial to follow. 
+* Create a github repo to hold your work. You can started quickly by forking the [gamecamp](https://github.com/learnleapfly/gamecamp) repo, which contains the template files you need
+* If you are using your own github repo, please make sure it has a valid LICENSE file, so we can incorporate your work into the project! (For Game Camp contributions, please use MIT for code, and CC-BY for assets and text content)
 
 ## Step 4
 Learn the Kivy basics: We suggest reviewing:
