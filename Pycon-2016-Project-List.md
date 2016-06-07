@@ -9,6 +9,7 @@ Once you have chosen a game or tutorial idea, please add it, and a link to your 
 * [Runny Bird](https://github.com/jrrickerson/scroller) (George, JR)
 * [Scramble Clone](https://github.com/c-muller/scramble-clone) (Christo, Eric)
 * [Hexagonal Board Strategy Game](https://github.com/dorianpula/gamecamp-strategy-game) (Dorian, Amy)
+
 #### Tutorial Run-throughs
 * [Galaxy Invaders](https://github.com/learnleapfly/galaxy_invaders) (@learnleapfly): 
 * [Pong Tutorial](https://github.com/learnleapfly/pong_tutorial) (from Kivy website): (Carl and Sophia)
