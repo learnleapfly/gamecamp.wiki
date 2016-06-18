@@ -46,7 +46,7 @@ Originally, the answer to installing modules without compiling was a tool called
 
 ### Installing Modules from Wheels: `pip` and `setuptools`
 
-Pip is a more modern replacement for `easy_install`. Pip lets you install packages packaged in the new <code>wheel</code> format described in [PEP 427](https://www.python.org/dev/peps/pep-0427 PEP 427). If you really want to know, you can look here for the differences between [wheel and egg](http://python-packaging-user-guide.readthedocs.io/en/latest/wheel_egg/ wheel and egg).
+`pip` is a more modern replacement for `easy_install`. `pip` lets you install packages packaged in the new <code>wheel</code> format described in [PEP 427](https://www.python.org/dev/peps/pep-0427 PEP 427). If you really want to know, you can look here for the differences between [wheel and egg](http://python-packaging-user-guide.readthedocs.io/en/latest/wheel_egg/ wheel and egg).
 
 Pip can install modules that you have checked out from github, can install directly from wheel (`.whl`) files, or can automatically find and install files from (PyPI)[https://pypi.python.org/pypi].
 
