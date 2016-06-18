@@ -24,5 +24,6 @@ If you participate in Game Camp, it is **very** important that you create an **e
 * For source code: the [MIT License](http://choosealicense.com/licenses/mit/)
 * For assets (image files, sound files) and notebooks: [CC-BY](https://creativecommons.org/licenses/by/3.0/us/) 
 
-### Building Games
-* [[Game Development Resources]]
+### References
+* Common tasks with `git`: [[Git Recipes]]
+* Sprites, graphics, sounds, and other [[Game Development Resources]]
