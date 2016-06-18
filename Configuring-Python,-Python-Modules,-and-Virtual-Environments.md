@@ -4,7 +4,7 @@ This material was given as a mini-tutorial called *Setting Up your Development E
 
 These days, you have a choice between python 2.7 and python 3.5. Whenever possible, you should choose the latest python (as of this writing, python 3.5). If this isn't possible, however, don't worry. Follow the directions below and you can easily and quickly switch between them. Or even use both. 
 
-> *Note*: If you want to do kivy development, you need to choose either python 2.7 or python 3.4, which seems at odds with the above advice. Notice we said _whenever possible_.
+> *Note*: If you want to do kivy development, you need to choose either python 2.7 or python 3.4, which seems at odds with the above advice. Notice we said _whenever possible_. Kivy is one of those cases when you should use something different, which is a very good argument for using virtual environments (either via `conda` or `virtualenv`, as explained below).
 
 ## Modules
 
