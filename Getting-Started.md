@@ -7,16 +7,15 @@ Here is some basic information to get you started.
 * Join #gamecamp on https://pyconsprints.slack.com. 
 
 ### If necessary, learn about the tools:
-* [[Configuring Python, Python Modules, and Virtual Environments]]
-* [[Using Git]]
-* [[Git Recipes]]
+* Need to get `python`, `pip/virtualenv`, or `conda` running? Check out our [[Configuring Python, Python Modules, and Virtual Environments]] guide.
+* New to distrubuted version control? See our [[Using Git]] guide, or check out the [[Git Recipes]].
 
-### Configuring your Machine
+### Configure your Machine for Kivy
 * [[Setting up a Kivy Development Environment]]
 
 ### Create a github repo
 
-The fastest way to get started is to clone this repo, and start writing your game in it.
+The fastest way to get started is to clone [the Game Camp repo](https://github.com/learnleapfly/gamecamp), and start writing your game in it.
 
 A few notes:
 
