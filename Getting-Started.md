@@ -1,5 +1,5 @@
 Welcome to Game Camp!
-Here is some basic information to get you started.
+Here is some basic information to get your machine configured for writing games in Kivy and Kivent.
 
 ### First, Get on Slack
 * Visit https://pyconsprints.herokuapp.com to request an account
