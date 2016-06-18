@@ -14,7 +14,7 @@ pip --version
 virtualenv --version
 ```
 
-If any of these commands fail to return a version number, or if you have never used a _python virtual environment_, you should read this document.
+If any of these commands fail to return a version number, or if you have never used a _python virtual environment_, you should read this document!
 
 ## Python Versions
 
