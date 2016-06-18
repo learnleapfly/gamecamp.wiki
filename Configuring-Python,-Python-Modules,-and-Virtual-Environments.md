@@ -26,16 +26,18 @@ cd python_package
 python setup.py install # or python setup.py install --user
 ```
 
-Of course, you should ask yourself _Where does this install to?_
+> **Note:**  Of course, you should ask yourself _Where does this install to?_ The `--user` flag indicates whether these should be installed in a user directory (vs system-wide).  
 
-Another way would be to do a
+Another way would be to do a:
 
 ```
 python setup.py build
 export PYTHONPATH=`pwd`:$PYTHONPATH
 ```
 
-This is fine for the occasional module, but it quickly becomes tiresome. 
+> **Note:** The examples here are given using the unix shell. To set environment variables on Windows, go to *Control Panel → System → Advanced system settings → Environment variables* and add the new variable. Note, this will not take effect until you exit and re-start a new `cmd.exe`.
+
+This process is perhaps fine for the occasional module (say, when you are developing with it), but it quickly becomes tiresome. 
 
 How do we install a python module without "compiling" something?
 
