@@ -1,4 +1,20 @@
 This material was given as a mini-tutorial called **Setting Up your Development Environment** at the Pycon 2016 Sprints. It is also accessible through the URL http://bit.ly/sprint-setup. Please let us know (or just fix!) any errors or omissions. Thanks, and happy sprinting!
+## Do I need these instructions?##
+Here's a quick test. Open a command prompt and type
+```
+python --version
+```
+and either
+```
+conda --version
+```
+or
+```
+pip --version
+virtualenv --version
+```
+
+If any of these commands fail to return a version number, or if you have never used a _python virtual environment_, you should read this document.
 
 ## Python Versions
 
