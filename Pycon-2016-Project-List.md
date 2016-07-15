@@ -12,6 +12,7 @@ Once you have chosen a game or tutorial idea, please add it, and a link to your 
 
 #### Tutorial Run-throughs
 * [Galaxy Invaders](https://github.com/learnleapfly/galaxy_invaders) (@learnleapfly): 
-* [Pong Tutorial](https://github.com/learnleapfly/pong_tutorial) (from Kivy website): (Carl and Sophia)
-* [Pong Tutorial with Notes](https://bitbucket.org/dorianpula/kivy-gamecamp-pong-tutorial) (Dorian)
-* [Pong Tutorial Notes](https://github.com/julisi/PongTutorial) (Julie and Rob)
+* [Pong Tutorial](https://github.com/llf-amy/gamecamp/tree/pong_tutorial) (Amy) A jupyter notebook reworking the pong tutorial and incorporating the following suggestions: 
+ * [Pong Tutorial](https://github.com/learnleapfly/pong_tutorial) (from Kivy website): (Carl and Sophia)
+ * [Pong Tutorial with Notes](https://bitbucket.org/dorianpula/kivy-gamecamp-pong-tutorial) (Dorian)
+ * [Pong Tutorial Notes](https://github.com/julisi/PongTutorial) (Julie and Rob)
