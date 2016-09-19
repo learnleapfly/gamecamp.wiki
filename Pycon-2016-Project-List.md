@@ -17,3 +17,6 @@ Once you have chosen a game or tutorial idea, please add it, and a link to your 
  * [Pong Tutorial Notes](https://github.com/julisi/PongTutorial) (Julie and Rob)
 * [Galaxy Invaders](https://github.com/learnleapfly/galaxy_invaders) (@learnleapfly): 
 * [Building a Boardgame - Bao](https://github.com/learnleapfly/boardgame_bao_tutorial): (Kjell)
+#### Other Kivy Tutorials
+* [Inclement's Kivy crash course](http://inclem.net/pages/kivy-crash-course/)
+* [Inclement's Unnamed Tutorial](https://github.com/inclement/kivy-tutorials/blob/master/text.rst)
