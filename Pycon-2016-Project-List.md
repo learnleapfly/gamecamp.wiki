@@ -14,9 +14,9 @@ Here are some projects that were completed during the GameCamp sprints:
 #### Tutorial Run-throughs
 We have taken a number of the games and turned them into jupyter notebook tutorials:
 * [Pong Tutorial](https://github.com/llf-amy/gamecamp/tree/pong_tutorial/pong_tutorial) (Amy) A jupyter notebook reworking the pong tutorial and incorporating the following suggestions: 
- * [Pong Tutorial](https://github.com/learnleapfly/pong_tutorial) (from Kivy website): (Carl and Sophia)
- * [Pong Tutorial with Notes](https://bitbucket.org/dorianpula/kivy-gamecamp-pong-tutorial) (Dorian)
- * [Pong Tutorial Notes](https://github.com/julisi/PongTutorial) (Julie and Rob)
+   * [Pong Tutorial](https://github.com/learnleapfly/pong_tutorial) (from Kivy website): (Carl and Sophia)
+   * [Pong Tutorial with Notes](https://bitbucket.org/dorianpula/kivy-gamecamp-pong-tutorial) (Dorian)
+   * [Pong Tutorial Notes](https://github.com/julisi/PongTutorial) (Julie and Rob)
 * [Galaxy Invaders](https://github.com/learnleapfly/galaxy_invaders) (@learnleapfly): 
 * [Building a Boardgame - Bao](https://github.com/learnleapfly/boardgame_bao_tutorial): (Kjell)
 
