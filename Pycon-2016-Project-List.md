@@ -4,6 +4,7 @@ Once you have chosen a game or tutorial idea, please add it, and a link to your 
 
 ### Projects and Github Links
 #### New Games
+Here are some projects that were completed during the GameCamp sprints:
 * [Minesweeper](https://github.com/learnleapfly/minesweeper) (Steve)
 * [Go](https://github.com/salvor7/GoKivyGo) (Andrew, Kevin)
 * [Runny Bird](https://github.com/jrrickerson/scroller) (George, JR)
@@ -11,6 +12,7 @@ Once you have chosen a game or tutorial idea, please add it, and a link to your 
 * [Hexagonal Board Strategy Game](https://github.com/dorianpula/gamecamp-strategy-game) (Dorian, Amy)
 
 #### Tutorial Run-throughs
+We have taken a number of the games and turned them into jupyter notebook tutorials:
 * [Pong Tutorial](https://github.com/llf-amy/gamecamp/tree/pong_tutorial/pong_tutorial) (Amy) A jupyter notebook reworking the pong tutorial and incorporating the following suggestions: 
  * [Pong Tutorial](https://github.com/learnleapfly/pong_tutorial) (from Kivy website): (Carl and Sophia)
  * [Pong Tutorial with Notes](https://bitbucket.org/dorianpula/kivy-gamecamp-pong-tutorial) (Dorian)
