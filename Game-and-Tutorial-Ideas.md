@@ -14,6 +14,7 @@ Need an idea to get started with? Here are some ideas you might try
 ## Improve an existing tutorial:
 * [Pong](https://kivy.org/docs/tutorials/pong.html)
 * [Galaxy Invaders](https://github.com/learnleapfly/galaxy_invaders)
+* [Building a Boardgame - Bao](https://github.com/learnleapfly/boardgame_bao_tutorial)
 
 ## Turn a game into a tutorial:
 * [Minesweeper](https://github.com/learnleapfly/minesweeper)
