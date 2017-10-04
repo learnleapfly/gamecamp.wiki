@@ -9,7 +9,7 @@ Game Camp is an open-source project aimed at helping anyone learn to make mobile
 
 ## Previous Events
 * Thanks for joining us for the [[Pycon 2016 Sprint]], **June 2-4, 2016** at the Portland Convention Center. 
-* We held a virtual sprint on **July 15-16 2016** to finish up some new tutorials.
+* We held a virtual sprint on **July 15-16 2016** to finish up some new tutorials; e.g. [Building a Boardgame - Bao]
 
 
 
